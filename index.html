@@ -172,8 +172,8 @@
     <div id="pageWrap"><canvas id="pageCanvas"></canvas></div>
 
     <div class="toggle">
-      <div>البطاقة بعرض الصفحة<small>مقفول = الحجم الحقيقي 85.6 × 54 مم</small></div>
-      <button class="switch" id="swFill"><i></i></button>
+      <div>البطاقة بعرض الصفحة<small>مفصول = الحجم الحقيقي 85.6 × 54 مم</small></div>
+      <button class="switch on" id="swFill"><i></i></button>
     </div>
 
     <div class="row">
@@ -199,7 +199,7 @@ var OUTW = 1600;              // warped card width in px
 var CARD_W_MM = 85.6, CARD_H_MM = 54;
 var S = {
   front: null, back: null,      // {src:canvas, corners:[[x,y]..4], raw:canvas, w:.., h:..}
-  side: null, filter: 'enhanced', fill: false, editing: false
+  side: null, filter: 'enhanced', fill: true, editing: false
 };
 var $ = function (id) { return document.getElementById(id); };
 var el = function (sel, root) { return (root || document).querySelector(sel); };
